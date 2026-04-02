@@ -1,0 +1,12 @@
+node_modules/
+package-lock.json
+package.json
+__pycache__/
+*.pyc
+.DS_Store
+experiment_checkpoint.json
+experiment_full_log.txt
+generate_report*.js
+*.docx
+*.pdf
+ergebnisse_detail.png
